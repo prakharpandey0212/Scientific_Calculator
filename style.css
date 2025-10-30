@@ -1,0 +1,242 @@
+.out{
+    background-color: rgb(57, 57, 57);
+    margin: 0;
+    padding: 2px 1px;
+    height: 562px;
+    width: 273px;
+    border: 20px;
+    border-radius: 15px;
+    justify-items: center;
+}
+.in{
+    background-color: rgb(57, 57, 57);
+    margin: 0;
+    padding: 10px;
+    height: 524px;
+    width: 230px;
+    border-radius: 15px;
+    border: 7px solid black;
+    border-bottom-color:rgb(92, 91, 91);
+    border-right-color:rgb(125, 125, 125);
+}
+.company{
+    color: white;
+    font-size: 20PX;
+    display: flex;
+    justify-content: space-between;
+}
+.a{
+    color: white;
+    justify-self: center;
+}
+#edition{
+    display: flex;
+    justify-self: flex-end;
+}
+.display {
+    
+    padding: 2px;
+    height: 60px;
+    width: 215px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: flex-end; 
+    background-color: rgba(206, 200, 200, 0.772);
+    border-radius: 7px;
+    border: 5px solid rgb(75, 74, 74);
+    padding-left: 10px; 
+    overflow: hidden;   
+}
+
+ .button1 button{
+   
+    font-size: 8px;
+    height: 20px;
+    margin: 5px;
+    width: 26px; 
+    border-radius: 50%;   
+    background-color: rgb(114, 111, 111);
+    border: 2px solid;
+    border-color: rgb(248, 246, 246);
+    border-color: rgb(248, 246, 246);
+    border-left: 2px;
+    border-top: 2px;
+ }
+.button2 button{
+   
+    font-size: 8px;
+    height: 20px;
+    margin: 5px;
+    width: 26px; 
+    border-radius: 50%; 
+    background-color: rgb(143, 141, 141);
+    border: 2px solid;
+    border-color: rgb(248, 246, 246);
+    border-left: 2px;
+    border-top: 2px;
+}
+.button3 button{
+    
+    height: 50px;
+    width: 60px; 
+    border-radius: 50%; 
+    justify-self: flex-end;
+    background-color: rgb(48, 48, 48);
+    border: 2px solid;
+    border-color: gray;
+    border-left: 2px;
+    border-top: 2px;
+}
+ .b{
+    margin:5px;
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .button4 button{
+      
+    font-size: 10px;
+    margin: 5px;
+    padding-left: 2px;
+    height: 20px;
+    width: 20px; 
+    border-radius: 50%; 
+    background-color: rgb(70, 69, 69);
+    border: 2.3px solid;
+    border-color: rgb(117, 116, 116);
+    border-left: 2px;
+    border-top: 2px;
+}
+.button5 button{
+    
+    font-size: 10px;
+    padding-left: 2px;
+    margin: 5px;
+    height: 20px;
+    width: 20px; 
+    border-radius: 50%; 
+    background-color: rgb(70, 69, 69);
+    border: 2.3px solid;
+    border-color: rgb(117, 116, 116);
+    border-left: 2px;
+    border-top: 2px;
+}
+.c{
+    display: flex;
+    justify-content: space-between;
+}
+.bu button{
+    font-size: 11px;
+    padding-left: 5px;
+    margin-top: 19px;
+    margin-left:9px ;
+    height: 19px;
+    width: 25px; 
+    border-radius: 30%; 
+    background-color: rgb(65, 64, 64);
+    border: 2.3px solid;
+    border-bottom-color:rgb(92, 91, 91);
+    border-right-color:rgb(125, 125, 125);
+}
+.bm button{
+    font-size: 9px;
+    padding-left: 2px;
+    margin-top: 19px;
+    margin-left:9px ;
+    height: 19px;
+    width: 25px; 
+    border-radius: 30%; 
+    background-color: rgb(65, 64, 64);
+    border: 2.3px solid;
+    border-bottom-color:rgb(92, 91, 91);
+    border-right-color:rgb(125, 125, 125);
+}
+.bl button{
+    font-size: 9px;
+    padding-left: 2px;
+    margin-top: 19px;
+    margin-left:9px ;
+    height: 19px;
+    width: 25px; 
+    border-radius: 30%; 
+    background-color: rgb(65, 64, 64);
+    border: 2.3px solid;
+    border-bottom-color:rgb(92, 91, 91);
+    border-right-color:rgb(125, 125, 125);
+    
+}
+#blu button{
+    margin-left: 2px;
+    margin-top: 15px;
+    height: 30px;
+    width: 40px; 
+    border-radius: 10px; 
+    background-color: rgb(75, 74, 74);
+    border: 4px solid;
+    border-bottom-color:rgb(92, 91, 91);
+    border-right-color:rgb(125, 125, 125);
+}
+#blm1 button{
+    margin-left: 2px;
+    margin-top: 15px;
+    height: 30px;
+    width: 40px; 
+    border-radius: 10px; 
+    background-color: rgb(75, 74, 74);
+    border-color:rgba(0, 0, 0, 0.959);
+    border: 4px solid;
+    border-bottom-color:rgb(92, 91, 91);
+    border-right-color:rgb(125, 125, 125);
+}
+#blm2 button{
+    margin-left: 2px;
+    margin-top: 15px;
+    height: 30px;
+    width: 40px; 
+    border-radius: 10px; 
+    background-color: rgb(75, 74, 74);
+    border: 4px solid;
+    border-bottom-color:rgb(92, 91, 91);
+    border-right-color:rgb(125, 125, 125);
+}
+#bll button{
+    margin-left: 2px;
+    margin-top: 15px;
+    height: 30px;
+    width: 40px; 
+    border-radius: 10px; 
+    background-color: rgb(75, 74, 74);
+    border: 4px solid;
+    border-bottom-color:rgb(92, 91, 91);
+    border-right-color:rgb(125, 125, 125);
+}
+button {
+  transition: all 0.15s ease;
+  transform: scale(1);
+}
+
+button:active {
+  transform: scale(0.92);
+  background-color: rgba(231, 228, 228, 0.541);
+}
+.glass {
+    display: flex;
+  background: rgba(255, 255, 255, 0.1);  
+  align-items: center; 
+  justify-content: center;
+  width: 500px;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px); 
+  -webkit-backdrop-filter: blur(5px); 
+  border: 3px solid rgba(79, 74, 79, 0.954); 
+  padding: 20px;
+  margin: 20px;
+  color: white;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
